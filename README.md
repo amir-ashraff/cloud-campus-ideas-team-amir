@@ -2,8 +2,9 @@
 
 ## Problem
 
-_To be added._
-
+Students often struggle to find course materials because they are scattered
+across emails, messaging groups, and personal drives. Files get lost or
+outdated, and new students do not know where to look.
 ## Proposed Idea
 
 _To be added._
